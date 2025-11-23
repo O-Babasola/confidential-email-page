@@ -1,0 +1,81 @@
+body{
+  scroll-behavior: smooth;
+  overflow-y: scroll;
+  font-family: "Times New Roman";
+  margin: 0px;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+#email{
+  padding: 60px;
+  padding-bottom: 100px;
+  margin-top: 50px;
+  width: 500px;
+  border: 2px solid;
+  background-color: rgb(250,240,230);
+  box-sizing: border-box;
+  position: relative;
+  line-height: 1.4;
+  box-shadow:  4px 0 8px grey; /* box-shadow: [horizontal] [vertical] [blur] [spread] [color], did not add spread into this one */
+
+
+}
+
+#confidential{
+  display: inline-block;
+  padding: 10px;
+  margin-left: 10px;
+  border: 3px solid red;
+  color: red;
+  
+  transform: rotate(-25deg) translate(170px, 90px);
+  font-size: 24px;
+  font-weight: bold;
+  top: 100px;
+  left: 50px;
+}
+
+#top-secret{
+  display: inline-block;
+  padding: 10px;
+  margin-left: 10px;
+  border: 3px solid red;
+  color: red;
+  font-size: 24px;
+  font-weight: bold;
+  transform: rotate(25deg) translate(0, 2.5px);
+  position: absolute;
+  bottom: 40px;    /* Distance from bottom */
+  right: 50px;     /* Distance from right */
+  z-index: 1; /* controls the stacking order of positioned elements on a web page.*/
+}
+
+.blurred{
+  filter: blur(3px);
+}
+
+p{
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+@media (max-width: 767px){
+   #top-secret{
+    font-size: 15px;
+  }
+
+  #confidential{
+    font-size: 15px;
+    top: 100px;
+    left: 50px;
+    transform: rotate(-25deg) translate(170px, 90px);
+    padding: 8px 12px;
+    
+    
+  }
+}
